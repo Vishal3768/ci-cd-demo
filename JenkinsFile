@@ -1,0 +1,25 @@
+pipeline {
+    agent any
+    stages {
+        stage('Checkout Code') {
+            steps {
+                echo 'Pulling code from Git...'
+            }
+        }
+        stage('Build') {
+            steps {
+                echo 'Building project with Maven...'
+            }
+        }
+        stage('Test') {
+            steps {
+                echo 'Running Unit Tests...'
+            }
+        }
+        stage('Deploy') {
+            steps {
+                echo 'Deploying application...'
+            }
+        }
+    }
+}
